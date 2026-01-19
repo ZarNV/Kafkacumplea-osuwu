@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Chiquis</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --oro: #d4af37;
+            --noche: #0a0e17;
+            --rosa-sobre: #e8a5a5;
+            --rosa-oscuro: #d38d8d;
+            --vino: #8b0000;
+            --crema-papel: #fffdf4;
+        }
+
+        body {
+            margin: 0;
+            background: var(--noche);
+            color: white;
+            font-family: 'Playfair Display', serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* --- Fondo Galáctico con Destellos --- */
+        .fondo {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(ellipse at bottom, #1B2735 0%, #090A0F 100%);
+            z-index: -1;
+        }
+
+        .estrella-fugaz {
+            position: absolute;
+            width: 2px; height: 2px;
+            background: white;
+            opacity: 0;
+            animation: shooting 3s linear infinite;
+        }
+
+        @keyframes shooting {
+            0% { transform: translateX(0) translateY(0); opacity: 1; }
+            20% { transform: translateX(-500px) translateY(500px); opacity: 0; }
+            100% { opacity: 0; }
+        }
+
+        /* --- Diseño del Sobre Premium --- */
+        .contenedor-sobre {
+            position: relative;
+            margin-top: 50px;
+            perspective: 1000px;
+            z-
